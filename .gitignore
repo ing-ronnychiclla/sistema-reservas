@@ -1,0 +1,52 @@
+# ==================== BACKEND (Spring Boot) ====================
+backend/target/
+backend/.idea/
+backend/*.iml
+backend/.project
+backend/.classpath
+backend/.settings/
+backend/bin/
+backend/.gradle/
+backend/gradle/
+backend/build/
+backend/.springBeans
+
+# Archivos de IDE
+backend/.vscode/
+backend/*.ipr
+backend/*.iws
+backend/*.ids
+
+# Logs
+backend/*.log
+backend/logs/
+
+# ==================== FRONTEND (React) ====================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.vite/
+frontend/.eslintcache
+
+# ==================== GENERAL/SISTEMA ====================
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Archivos temporales
+*.tmp
+*.temp
+.cache/
